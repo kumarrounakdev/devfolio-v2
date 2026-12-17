@@ -5,8 +5,6 @@ It presents projects, skills, education, and contact details inside an interacti
 
 **Live demo:** [kumarrounak.is-a.dev](https://kumarrounak.is-a.dev/)
 
-![Portfolio preview](./public/og-cover.png)
-
 ## Features
 
 - **Desktop-style UI** — menu bar, dock, draggable/resizable-feeling windows, and desktop shortcuts.
