@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A macOS-inspired personal developer portfolio built with React, Vite, JSX and traditional CSS.",
+  "description": "A macOS-inspired personal developer portfolio built with React, Vite, JSX and traditional CSS, showcasing Full Stack (MERN) and n8n automation projects.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

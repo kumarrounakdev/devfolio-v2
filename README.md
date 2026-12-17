@@ -5,6 +5,8 @@ Instead of a static landing page, this project turns a portfolio into an interac
 
 **Live demo:** [kumarrounak.is-a.dev](https://kumarrounak.is-a.dev/)
 
+> Built to showcase my work as a Full Stack Developer (MERN) with experience in n8n automation and workflow-driven products.
+
 ## Why This Project Stands Out
 
 - **Product-minded UI engineering:** Recreates a desktop OS feel (windows, dock, menu bar, shortcuts) while keeping the content readable and usable.

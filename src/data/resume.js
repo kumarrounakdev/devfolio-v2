@@ -11,61 +11,85 @@
  */
 export const resume = {
   name: 'Rounak Kumar',
-  role: 'Frontend Developer',
+  role: 'Full Stack Developer | n8n Automation Developer',
   /** The contact block as printed at the top of the document. */
   printed: {
+    location: 'Delhi, India',
+    phone: '+91 81787 82184',
     email: 'kumarrounak172@gmail.com',
-    phone: '+91 817 878 2184',
+    github: 'github.com/kumarrounakdev',
+    portfolio: 'kumarrounak.is-a.dev',
   },
   summary:
-    'Frontend Developer with hands-on project experience in HTML, CSS, JavaScript, and React.js. ' +
-    'Skilled in building responsive interfaces, reusable components, routing, state management, and REST ' +
-    'API integration. Currently pursuing BCA and seeking a Frontend Developer Fresher role.',
+    'Full Stack Developer skilled in the MERN stack (MongoDB, Express.js, React, Node.js), building responsive web applications and RESTful APIs. ' +
+    'Experienced in automating real-world workflows with n8n, webhooks and API integrations. ' +
+    'Built four React-based projects, including a MERN blogging platform and a booking system with automated email notifications.',
   skills: [
-    { group: 'Languages', items: ['HTML5', 'CSS3', 'JavaScript (ES6+)'] },
-    { group: 'Frontend', items: ['React.js', 'React Router', 'Redux', 'Redux Toolkit (RTK)'] },
-    { group: 'Styling', items: ['CSS', 'Responsive Web Design'] },
-    {
-      group: 'Concepts',
-      items: ['REST APIs', 'State Management', 'Component-Based Architecture', 'Responsive UI Development'],
-    },
+    { group: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Redux Toolkit', 'Vite', 'GSAP'] },
+    { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'bcrypt'] },
+    { group: 'Database', items: ['MongoDB', 'Mongoose'] },
+    { group: 'Automation', items: ['n8n', 'Webhooks', 'API Integration', 'SMTP'] },
+    { group: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code'] },
   ],
   projects: [
     {
-      name: 'Component Vault — Frontend Code Snippet Manager',
-      live: 'https://componentvault.netlify.app/',
+      name: 'Inkheaven — Tattoo Studio Management System',
+      github: 'https://github.com/kumarrounakdev/inkheaven',
+      tech: ['React 19', 'Vite', 'JavaScript', 'GSAP', 'n8n', 'Docker', 'SMTP', 'CSS'],
       points: [
-        'Built a client-side code snippet manager using React 19, Vite 8, and Monaco Editor for creating and editing JSX and CSS components.',
-        'Implemented search, tag-based filtering, favourites, collections, and CRUD functionality with reusable React components and Context API state management.',
-        'Added React Router v7 nested routing, localStorage persistence, URL search parameters, one-click code copying, and custom CSS design tokens.',
+        'Built a booking website, admin dashboard and n8n automation workflow, connected through a shared webhook.',
+        'Implemented appointment validation, slot-availability checks and alternative-slot suggestions.',
+        'Developed admin tools to search, filter, confirm, reschedule and manage appointments, with CSV export.',
+        'Automated customer email notifications with n8n and SMTP, including a flow where customers pick from alternative slots when rescheduling.',
       ],
     },
     {
-      name: 'Roster — HR Management Web Application',
-      live: 'https://roster-hrdesk.netlify.app/',
+      name: 'BlogSphere — Full-Stack MERN Blogging Platform',
+      live: 'https://blog-sphere-lv7k.vercel.app',
+      github: 'https://github.com/kumarrounakdev/blog-sphere',
+      tech: ['React 18', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'JWT', 'bcrypt', 'Multer', 'Postman'],
       points: [
-        'Built an HR management application using React and reusable components for employee, attendance, leave, holiday, and calendar workflows.',
-        'Implemented client-side routing with React Router, protected routes, dynamic employee routes, and shared application state using Context API.',
-        'Added localStorage persistence, reusable forms and modals, search/filter interfaces, and CSS-based dark theme support for the application.',
+        'Built a full-stack blogging platform with a React frontend and an Express REST API on MongoDB, deployed using Vercel, Render and MongoDB Atlas.',
+        'Implemented JWT authentication, bcrypt password hashing, role-based access control (user/admin), rate limiting and a password reset flow.',
+        'Developed blog workflows with drafts and publishing, slug-based pages, search, filters, sorting, pagination and cover image uploads, plus likes, bookmarks and comments with ownership checks.',
+        'Created a user dashboard and an admin panel to manage users, blogs, categories and inquiries, and documented the API with a 50-route Postman collection.',
+      ],
+    },
+    {
+      name: 'Personal Developer Portfolio',
+      live: 'https://kumarrounak.is-a.dev/',
+      github: 'https://github.com/kumarrounakdev/devfolio-v2',
+      tech: ['React 19', 'Vite', 'JavaScript', 'GSAP', 'CSS'],
+      points: [
+        'Built an interactive macOS-inspired desktop-style portfolio with draggable windows, an interactive Dock and a Finder-style project browser.',
+        'Added light and dark themes, animations and responsive mobile layouts.',
+        'Created dedicated sections for projects, skills, education and contact information.',
+      ],
+    },
+    {
+      name: 'Component Vault',
+      live: 'https://componentvault.netlify.app/',
+      github: 'https://github.com/kumarrounakdev/component-vault',
+      tech: ['React 19', 'Vite', 'React Router', 'Monaco Editor', 'CSS', 'localStorage'],
+      points: [
+        'Built a local-first workspace to store, organize, edit and preview reusable React components, using Monaco Editor for JSX/CSS with real-time previews.',
+        'Implemented collections, custom tags, favourites, filtering and global search.',
+        'Added JSON import/export, copy-to-clipboard, duplicate, restore and soft-delete, with data persisted in localStorage and no backend required.',
       ],
     },
   ],
-  training: {
-    course: 'Full Stack Web Development',
-    place: 'DICE Academy, Tilak Nagar, New Delhi',
-  },
   education: [
     {
-      award: 'Bachelor of Computer Application (BCA)',
-      place: 'Manipal University Jaipur — Online BCA',
-      when: '2026 – 2029 (Expected)',
-      note: 'Currently in 1st year',
+      award: 'Bachelor of Computer Applications (BCA)',
+      place: 'Manipal University Jaipur (Online)',
+      when: '2026 — 2029 (Expected)',
+      note: '',
     },
+  ],
+  certifications: [
     {
-      award: 'Class XII — 78%',
-      place: 'Rajkiya Pratibha Vikas Vidyalaya, New Delhi',
-      when: '2026',
-      note: 'Central Board of Secondary Education',
+      name: 'Full Stack Web Development',
+      place: 'DICE Academy, Tilak Nagar, Delhi',
     },
   ],
 };

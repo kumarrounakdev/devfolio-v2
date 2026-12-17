@@ -16,7 +16,7 @@
  *  `og:url`, `og:image` and `<link rel=canonical>` are built from, because a share
  *  card needs absolute URLs and a wrong one is worse than none: leave '' and those
  *  tags are simply not emitted, instead of pointing at a domain nobody owns. */
-const SITE_URL = '';
+const SITE_URL = 'https://kumarrounak.is-a.dev';
 
 /** Your GitHub username only, e.g. 'octocat'. Leave '' to hide all GitHub UI. */
 const GITHUB_USERNAME = 'kumarrounakdev';
@@ -25,7 +25,7 @@ const GITHUB_USERNAME = 'kumarrounakdev';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/kumar-rounak-dev/';
 
 /** Where every mailto: link points. Leave '' to hide the email channel and action. */
-const EMAIL = 'kumarrounak.dev@gmail.com';
+const EMAIL = 'kumarrounak172@gmail.com';
 
 /** International format with country code, e.g. '+919876543210'. Only digits and a leading '+'. */
 const WHATSAPP_PHONE = '+918178782184';
@@ -56,13 +56,11 @@ a face that does not exist yet. */
 const AVATAR_URL = '';
 
 export const site = {
-  /* The tab, the share card and the search snippet. Lead with what this site
-     actually shows: the two live projects on it are React front ends, and the CV
-     says Frontend Developer — so that is the headline, and the wider stack stays
-     where it can be read as prose rather than as a claim. */
-  title: 'Rounak Kumar — Frontend Developer',
+  /* The tab, the share card and the search snippet. Keep this aligned with the
+     resume and the actual projects on the site. */
+  title: 'Rounak Kumar — Full Stack Developer',
   description:
-    'An interactive, desktop-style portfolio by Rounak Kumar: React projects, a printable résumé, skills, education, live widgets and direct contact.',
+    'Interactive macOS-style portfolio by Rounak Kumar, a Full Stack Developer skilled in MERN, n8n automation, React projects, and practical web workflows.',
   appLabel: 'Rounak Kumar',
   lang: 'en',
   /** Absolute origin of the deployed site, or '' when it is not published yet. */
@@ -71,12 +69,11 @@ export const site = {
 
 export const profile = {
   name: 'Rounak Kumar',
-  /* The line under the name in the hero, the About window and the phone card.
-     One role, spelled the way the résumé spells it. */
-  title: 'Frontend Developer',
+  /* The line under the name in the hero, the About window and the phone card. */
+  title: 'Full Stack Developer | n8n Automation Developer',
   headline: 'Building useful digital products and intelligent workflows.',
   description:
-    'I build responsive web applications, practical developer tools, and automation workflows using modern JavaScript technologies.',
+    'I build responsive web applications and RESTful APIs with the MERN stack, and automate real-world workflows using n8n, webhooks, and API integrations.',
   // status: 'available' | 'busy' | 'unavailable' — the dot is filled and pulses for
   // 'available' and sits flat for anything else; the word beside it is the reading.
   availability: { status: 'available', label: 'Open to opportunities' },
@@ -104,19 +101,19 @@ export const profile = {
     linkedin: LINKEDIN_URL,
   },
   // Small chips under the hero description.
-  techLabels: ['React', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'n8n', 'Vite'],
+  techLabels: ['React', 'Node.js', 'Express', 'MongoDB', 'n8n', 'JavaScript', 'Vite'],
   // Shown in the hero side panel. Keep these factual.
   focus: [
-    'Full-stack web applications with React on the front end and Node.js/Express on the back end',
-    'Browser-based developer tools that remove friction from everyday work',
-    'Workflow automation with n8n: webhooks, form routing and email notifications',
+    'Full-stack MERN applications with responsive React interfaces and RESTful APIs',
+    'Workflow automation with n8n using webhooks, API integrations, and email notifications',
+    'Practical developer tools and product features that solve real workflow problems',
   ],
 };
 
 export const about = {
   intro: [
-    'I am a full-stack developer working mainly with the MERN stack. Most of my time goes into front-end structure and back-end wiring: clear component boundaries, readable CSS, honest API contracts and interfaces that stay usable on a phone.',
-    'Alongside application work I build automation. A lot of repetitive studio and admin busywork — booking requests, notifications, spreadsheet syncing — is better handled by a workflow than by a human copy-pasting between tabs, so I design those flows in n8n and keep them documented.',
+    'I am a Full Stack Developer skilled in the MERN stack (MongoDB, Express.js, React, Node.js), building responsive web applications and RESTful APIs.',
+    'I also automate real-world workflows with n8n, webhooks, and API integrations. I enjoy building products that are useful end to end — from the interface to the backend and the automation around it.',
   ],
   principles: [
     {
@@ -124,8 +121,8 @@ export const about = {
       text: 'A feature is only finished when a real person can complete the task without explanation.',
     },
     {
-      title: 'Small, boring, readable code',
-      text: 'Short functions, plain CSS, no framework for the sake of it. The next reader matters more than the clever one-liner.',
+      title: 'Small, readable code',
+      text: 'Clear components, plain CSS, and straightforward logic that the next reader can understand quickly.',
     },
     {
       title: 'Debug from the evidence',
@@ -133,30 +130,30 @@ export const about = {
     },
     {
       title: 'Automate the repeatable part',
-      text: 'If a task happens more than a few times a week, it becomes a workflow with a fallback for when it fails.',
+      text: 'If a task repeats often, it becomes a workflow with clear triggers, checks, and fallbacks.',
     },
   ],
   building: [
     'React applications with Vite',
     'REST APIs with Node.js and Express',
-    'MongoDB schemas with Mongoose',
+    'MongoDB data models with Mongoose',
     'n8n workflows and webhook integrations',
   ],
   goals: [
-    'Grow into a developer who owns features end to end — interface, API, deployment and the automation around them.',
-    'Keep production-quality habits: version control discipline, testing the paths that matter, and measurable accessibility instead of guesses.',
+    'Grow as a developer who can own features end to end — interface, API, deployment, and automation.',
+    'Keep building production-quality habits: clean code, testing important flows, and practical problem solving.',
   ],
   // Rendered as a compact list in the About window; leave '' to hide an item.
   facts: [
     { label: 'Based in', value: 'Delhi, India' },
-    { label: 'Working with', value: 'JavaScript, React, Node.js, n8n' },
-    { label: 'Preferred stack', value: 'MERN' },
+    { label: 'Working with', value: 'MERN, n8n, JavaScript' },
+    { label: 'Preferred stack', value: 'MongoDB, Express, React, Node.js' },
   ],
 };
 
 export const contact = {
   intro:
-    'Available for full-stack and automation work — freelance projects, internships and junior developer roles. Email or WhatsApp is fastest; a call works well once there is a brief to talk through.',
+    'Available for full-stack and automation work — freelance projects, internships, and junior developer roles. Email or WhatsApp is fastest; a call works well once there is a brief to talk through.',
   responseTime: '',
 };
 

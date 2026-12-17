@@ -14,45 +14,36 @@ export const skillGroups = [
   {
     id: 'frontend',
     title: 'Frontend Development',
-    blurb: 'Interfaces built to be readable in the DOM and usable on a phone.',
-    items: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'React.js',
-      'Vite',
-      'React Router',
-      'Redux Toolkit',
-    ],
+    blurb: 'Responsive interfaces and component-driven web apps.',
+    items: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Redux Toolkit', 'Vite', 'GSAP'],
   },
   {
     id: 'backend',
     title: 'Backend Development',
-    blurb: 'APIs and data models for MERN applications.',
-    items: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'REST APIs'],
+    blurb: 'APIs and server-side application logic for MERN projects.',
+    items: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'bcrypt'],
+  },
+  {
+    id: 'database',
+    title: 'Database',
+    blurb: 'Data modeling and persistence for web applications.',
+    items: ['MongoDB', 'Mongoose'],
   },
   {
     id: 'automation',
     title: 'Automation',
-    blurb: 'Practical workflow automation around forms, email and third-party APIs.',
-    items: [
-      { name: 'n8n', note: 'self-hosted, webhook-driven' },
-      { name: 'Workflow design', note: 'triggers, branches, error paths' },
-      'Webhook-based integrations',
-      'Email automation',
-      'API integrations',
-    ],
+    blurb: 'Workflow automation using webhooks, APIs, and notifications.',
+    items: ['n8n', 'Webhooks', 'API Integration', 'SMTP'],
   },
   {
     id: 'tools',
     title: 'Tools & Workflow',
-    blurb: 'What is open on the second monitor every day.',
-    items: ['Git', 'GitHub', 'VS Code', 'npm'],
-    // Add 'Docker' here only once you have actually used it in a project.
+    blurb: 'Tools used for development, testing, and collaboration.',
+    items: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code'],
   },
 ];
 
 /** Highlighted in the Skills window header as "primary stack". */
-export const primaryStack = ['React', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'n8n'];
+export const primaryStack = ['React', 'Node.js', 'Express', 'MongoDB', 'n8n', 'JavaScript'];
 
 export default skillGroups;

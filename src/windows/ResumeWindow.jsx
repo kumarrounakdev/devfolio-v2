@@ -32,6 +32,10 @@ export function ResumeWindow() {
     );
   }
 
+  const printed = resume.printed || {};
+  const printedLine = [printed.location, printed.phone, printed.email].filter(Boolean).join(' · ');
+  const certifications = resume.certifications || (resume.training ? [resume.training] : []);
+
   return (
     <WindowPane bare className="resume-pane">
       <article className="resume">
@@ -39,9 +43,7 @@ export function ResumeWindow() {
           <div className="resume-head__id">
             <p className="eyebrow">{resume.role}</p>
             <h3 className="resume-name">{resume.name}</h3>
-            <p className="resume-printed mono">
-              {resume.printed.phone} · {resume.printed.email}
-            </p>
+            <p className="resume-printed mono">{printedLine}</p>
           </div>
 
           <div className="resume-actions">
@@ -102,13 +104,16 @@ export function ResumeWindow() {
                  one long line here; split on the dash and it becomes a title with a
                  kind under it, in the widths this window has. */
               const [name, kind] = project.name.split(' — ');
+              const link = project.live || project.github || '';
               return (
                 <div className="resume-project" key={project.name}>
                   <p className="resume-project__name">{name}</p>
                   {kind ? <p className="resume-project__kind">{kind}</p> : null}
-                  <a className="resume-project__live mono" href={safeHref(project.live)}>
-                    {project.live.replace(/^https?:\/\//, '')}
-                  </a>
+                  {isSet(link) ? (
+                    <a className="resume-project__live mono" href={safeHref(link)} target="_blank" rel="noreferrer noopener">
+                      {link.replace(/^https?:\/\//, '')}
+                    </a>
+                  ) : null}
                   <ul className="resume-points">
                     {project.points.map((point) => (
                       <li key={point}>{point}</li>
@@ -120,22 +125,24 @@ export function ResumeWindow() {
           </section>
 
           <section className="resume-section">
-            <h4 className="resume-section__title">Training and education</h4>
+            <h4 className="resume-section__title">Education &amp; certifications</h4>
             <dl className="resume-lines">
-              <div className="resume-line">
-                <dt className="mono">Course</dt>
-                <dd>
-                  {resume.training.course}
-                  <span className="resume-line__note">{resume.training.place}</span>
-                </dd>
-              </div>
+              {certifications.map((item) => (
+                <div className="resume-line" key={item.name || item.course}>
+                  <dt className="mono">Certification</dt>
+                  <dd>
+                    {item.name || item.course}
+                    {item.place ? <span className="resume-line__note">{item.place}</span> : null}
+                  </dd>
+                </div>
+              ))}
               {resume.education.map((line) => (
                 <div className="resume-line" key={line.award}>
                   <dt className="mono">{line.when}</dt>
                   <dd>
                     {line.award}
                     <span className="resume-line__note">
-                      {line.place} · {line.note}
+                      {[line.place, line.note].filter(Boolean).join(' · ')}
                     </span>
                   </dd>
                 </div>
@@ -145,7 +152,7 @@ export function ResumeWindow() {
         </div>
 
         <p className="window-note">
-          The contact line above is the one printed in the document. The site’s own email link uses the address
+          The contact line above is the one printed in the document. The site's own email link uses the address
           configured in <code>src/data/portfolio.js</code>, so if the two should match, change the file and this
           window with it.
         </p>
