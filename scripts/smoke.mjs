@@ -369,14 +369,14 @@ async function main() {
   assert('it opens as a window like any other app', Boolean(resumeWin), $('.window')?.className);
   assert(
     'the download is the configured file, asked for by name',
-    resumeWin?.querySelector('a[download]')?.getAttribute('href') === '/resume-rounak-frontend.pdf' &&
+    resumeWin?.querySelector('a[download]')?.getAttribute('href') === '/rounak-resume.pdf' &&
       resumeWin?.querySelector('a[download]')?.hasAttribute('download'),
     resumeWin?.querySelector('a[download]')?.getAttribute('href'),
   );
   assert(
     'and the document is public/: the path the app prints is a file that exists',
-    existsSync(new URL('../public/resume-rounak-frontend.pdf', import.meta.url)),
-    'public/resume-rounak-frontend.pdf',
+    existsSync(new URL('../public/rounak-resume.pdf', import.meta.url)),
+    'public/rounak-resume.pdf',
   );
   assert(
     'the PDF is not fetched before anyone asks for it',
@@ -402,7 +402,7 @@ async function main() {
   );
   assert(
     'the window says where its text came from instead of posing as the source',
-    /resume-rounak-frontend/.test($('.window--resume .resume-file')?.textContent ?? '') &&
+    /rounak-resume/.test($('.window--resume .resume-file')?.textContent ?? '') &&
       /Component Vault/.test(resumeWin?.textContent ?? '') &&
       /Manipal University Jaipur/.test(resumeWin?.textContent ?? ''),
     (resumeWin?.textContent ?? '').slice(0, 60),
@@ -2555,7 +2555,7 @@ console.log('\nthe jump-to palette, the motion switch and the head');
       /usableCoords/.test(sourceText('utils/weather.js')) &&
       /coords: profile.coords/.test(sourceText('components/widgets.jsx')),
   );
-  const resumePdf = readFileSync(new URL('../public/resume-rounak-frontend.pdf', import.meta.url));
+  const resumePdf = readFileSync(new URL('../public/rounak-resume.pdf', import.meta.url));
   assert(
     'the CV carries its own title into a downloads list, not the name of an export',
     /\/Title \(Rounak Kumar - Frontend Developer\)/.test(resumePdf.toString('latin1')) &&
@@ -2726,7 +2726,7 @@ console.log('\nthe graph in daylight, and what the page is allowed to do');
     ['//evil.example/x', ''],
     ['https://github.com/kumarrounakdev', 'https://github.com/kumarrounakdev'],
     ['mailto:a@b.co', 'mailto:a@b.co'],
-    ['/resume-rounak-frontend.pdf', '/resume-rounak-frontend.pdf'],
+    ['/rounak-resume.pdf', '/rounak-resume.pdf'],
     ['', ''],
   ];
   const allowed = schemes.filter(([input, expected]) => links.safeHref(input) === expected);

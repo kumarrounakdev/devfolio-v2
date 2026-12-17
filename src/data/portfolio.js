@@ -37,7 +37,7 @@ const WHATSAPP_MESSAGE = '';
 /** The CV itself, served from `public/`. The Résumé app embeds this file and the
  * File menu opens it directly; leave '' and both hide themselves rather than
  * pointing at a document that is not there. */
-const RESUME_URL = '/resume-rounak-frontend.pdf';
+const RESUME_URL = '/rounak-resume.pdf';
 
 /** The weather widget's location, e.g. 'Delhi' — set it and that tile becomes a
  * reading of a real forecast; leave '' and the tile says so instead of guessing. */

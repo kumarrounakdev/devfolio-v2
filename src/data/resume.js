@@ -1,5 +1,5 @@
 /**
- * The curriculum vitae, transcribed from `public/resume-rounak-frontend.pdf`.
+ * The curriculum vitae, transcribed from `public/rounak-resume.pdf`.
  *
  * The window this feeds is the document, readable: selectable text, a dark
  * appearance that is actually dark, and lines that fit a 390px screen. The PDF
