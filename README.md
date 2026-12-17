@@ -87,9 +87,3 @@ Unconfigured values are handled safely (for example, empty links/buttons are hid
 
 This is a static Vite app. Build with `npm run build` and deploy the `dist/` folder to any static hosting provider (Vercel, Netlify, Cloudflare Pages, etc.).
 
-## Author
-
-**Rounak Kumar**  
-- Portfolio: [kumarrounak.is-a.dev](https://kumarrounak.is-a.dev/)
-- GitHub: [@kumarrounakdev](https://github.com/kumarrounakdev)
-- LinkedIn: [kumar-rounak-dev](https://www.linkedin.com/in/kumar-rounak-dev/)
