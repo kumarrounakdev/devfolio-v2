@@ -1,27 +1,60 @@
 # Devfolio v2
 
-A macOS-inspired personal developer portfolio built with React, Vite, and GSAP.  
-It presents projects, skills, education, and contact details inside an interactive desktop-style interface, with a mobile-friendly iOS-style layout.
+A macOS-inspired personal developer portfolio built with **React 19, Vite, and GSAP**.  
+Instead of a static landing page, this project turns a portfolio into an interactive desktop experience with real app windows, a dock, menu bar, keyboard-friendly navigation, and a mobile iOS-style presentation.
 
 **Live demo:** [kumarrounak.is-a.dev](https://kumarrounak.is-a.dev/)
 
+## Why This Project Stands Out
+
+- **Product-minded UI engineering:** Recreates a desktop OS feel (windows, dock, menu bar, shortcuts) while keeping the content readable and usable.
+- **Thoughtful UX details:** Includes reduced-motion support, theme switching, keyboard interactions, focus handling, and responsive behavior across desktop/mobile.
+- **Performance-aware architecture:** Lazy-loads non-critical app windows so the initial experience stays lighter.
+- **Maintainable content system:** Portfolio content is driven by data files (`src/data/`) instead of hardcoded component copy.
+- **Tested behavior:** Includes static checks and headless smoke tests (including a reduced-motion pass) to catch regressions.
+
 ## Features
 
-- **Desktop-style UI** — menu bar, dock, draggable/resizable-feeling windows, and desktop shortcuts.
-- **Built-in app windows** — Portfolio, Projects, About, Skills, Education, Resume, GitHub, Contact, Settings, Terminal, and Guide.
-- **Mobile experience** — switches to a phone-style home screen/app layout on smaller/touch screens.
-- **Theme support** — light/dark appearance with system preference support.
-- **Config-driven content** — personal details and portfolio data live in `src/data/`.
-- **Motion-aware** — GSAP animations with reduced-motion support.
-- **Performance-minded** — lazy-loaded window chunks and a static production build.
+- **Desktop experience**
+  - Menu bar with app/actions
+  - Dock with app launching
+  - Draggable window workflow with open/minimize/zoom/close states
+  - Desktop shortcuts for key apps
+
+- **Portfolio apps/windows**
+  - Portfolio, Projects, About, Skills, Education, Resume
+  - GitHub, Contact, Settings, Terminal, Guide
+  - Project details view with structured project content
+
+- **Mobile experience**
+  - Switches to a phone-style home screen/app layout on smaller/touch devices
+  - Preserves the same portfolio content in a mobile-native interaction model
+
+- **Customization & theming**
+  - Light/dark appearance (with system preference support)
+  - Centralized personal/project data configuration
+  - Safe handling for unconfigured links/fields (hidden instead of broken placeholders)
+
+- **Accessibility & motion**
+  - Semantic landmarks and labeled controls
+  - Keyboard-accessible interactions in key UI flows
+  - `prefers-reduced-motion` support and reduced-motion mode checks
 
 ## Tech Stack
 
-- [React 19](https://react.dev/)
-- [Vite](https://vite.dev/)
-- [GSAP](https://gsap.com/)
-- [Lucide React](https://lucide.dev/)
-- Plain CSS (no UI framework)
+- **Frontend:** React 19, JSX
+- **Build Tool:** Vite
+- **Animation:** GSAP
+- **Icons:** Lucide React
+- **Styling:** Plain CSS (custom design system/tokens, no UI framework)
+- **Testing/Checks:** Node scripts + JSDOM smoke tests
+
+## Engineering Notes
+
+- **Window management:** A dedicated window manager handles window state (open/minimize/maximize/z-order/position) and transitions.
+- **Code splitting:** The main window loads first; other windows are lazy-loaded as separate chunks for better initial load.
+- **Config-driven content:** Personal details, projects, skills, education, and legal/settings content are separated into `src/data/`.
+- **Reliability checks:** `npm test` runs static checks and smoke tests, including a reduced-motion run.
 
 ## Getting Started
 
@@ -30,14 +63,19 @@ It presents projects, skills, education, and contact details inside an interacti
 - Node.js (LTS recommended)
 - npm
 
-### Install & run
+### Install
 
 ```bash
 npm install
+```
+
+### Run locally
+
+```bash
 npm run dev
 ```
 
-### Production build
+### Build and preview
 
 ```bash
 npm run build
@@ -71,9 +109,9 @@ public/         Static assets (favicon, OG image, resume PDF, headers)
 scripts/        Check and smoke test scripts
 ```
 
-## Customize
+## Customize for Your Own Use
 
-Update the content in `src/data/`:
+Update content in `src/data/`:
 
 - `portfolio.js` — name, role, headline, contact links, site URL, location, resume/avatar settings
 - `projects.js` — project entries and categories
@@ -81,9 +119,9 @@ Update the content in `src/data/`:
 - `education.js` — education timeline
 - `legal.js` — settings/legal text content
 
-Unconfigured values are handled safely (for example, empty links/buttons are hidden instead of pointing to placeholders).
-
 ## Deployment
 
-This is a static Vite app. Build with `npm run build` and deploy the `dist/` folder to any static hosting provider (Vercel, Netlify, Cloudflare Pages, etc.).
+This is a static Vite app.
 
+1. Run `npm run build`
+2. Deploy the generated `dist/` folder to a static host (Vercel, Netlify, Cloudflare Pages, etc.)
